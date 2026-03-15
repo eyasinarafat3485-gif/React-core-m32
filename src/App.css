@@ -193,3 +193,10 @@
   justify-items: center;
   /* background-color: rgb(255, 255, 255); */
 }
+
+.card{
+  border: 2px solid gold;
+  margin: 10px;
+  padding: 10px 120px;
+  border-radius: 25px;
+}
